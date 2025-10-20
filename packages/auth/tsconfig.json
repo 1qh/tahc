@@ -1,0 +1,12 @@
+{
+  "extends": "@a/tsconfig/base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "paths": {
+      "types": ["../../types"],
+      "constant": ["../../constant"]
+    }
+  },
+  "include": ["src", "*.ts"],
+  "exclude": ["node_modules"]
+}

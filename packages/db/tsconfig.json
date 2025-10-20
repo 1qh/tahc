@@ -1,0 +1,11 @@
+{
+  "extends": "@a/tsconfig/compiled-package.json",
+  "compilerOptions": {
+    "paths": {
+      "types": ["../../types"],
+      "constant": ["../../constant"]
+    }
+  },
+  "exclude": ["node_modules"],
+  "include": ["src", "../../seed-data.ts"]
+}

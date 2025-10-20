@@ -1,0 +1,13 @@
+{
+  "extends": "@a/tsconfig/base.json",
+  "compilerOptions": {
+    "lib": ["ESNext", "dom", "dom.iterable"],
+    "jsx": "preserve",
+    "rootDir": ".",
+    "paths": {
+      "@a/ui/*": ["./src/*"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist"]
+}

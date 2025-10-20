@@ -1,0 +1,29 @@
+{
+  "name": "@a/1",
+  "type": "module",
+  "scripts": {
+    "build": "bun with-env next build --turbo",
+    "clean": "git clean -xdf .cache .next .turbo node_modules",
+    "dev": "bun with-env next dev --turbo",
+    "lint": "eslint",
+    "start": "bun with-env next start",
+    "typecheck": "tsc --noEmit",
+    "with-env": "dotenv -e ../../.env --"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "latest",
+    "@monaco-editor/react": "latest",
+    "motion": "latest",
+    "next": "canary",
+    "react-hotkeys-hook": "latest",
+    "redis": "latest",
+    "resumable-stream": "latest",
+    "server-only": "latest",
+    "tokenx": "latest",
+    "usehooks-ts": "latest"
+  },
+  "devDependencies": {
+    "@types/papaparse": "latest",
+    "pyodide": "latest"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "jsx": "preserve",
+    "lib": ["dom", "dom.iterable", "ESNext"],
+    "paths": {
+      "constant": ["../../constant"],
+      "types": ["../../types"],
+      "~/*": ["./src/*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "exclude": ["node_modules"],
+  "extends": "@a/tsconfig/base.json",
+  "include": [".", ".next/types/**/*.ts"]
+}
